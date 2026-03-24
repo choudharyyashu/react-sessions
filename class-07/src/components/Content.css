@@ -1,0 +1,28 @@
+.container {
+  padding: 40px;
+  text-align: center;
+}
+
+.container h1 {
+  margin-bottom: 10px;
+}
+
+.container p {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  width: 150px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
